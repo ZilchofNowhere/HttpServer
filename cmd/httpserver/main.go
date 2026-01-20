@@ -1,7 +1,5 @@
 package main
 
-// TODO: fix the last part (video endpoint and also the chunked part is probably not working right idk)
-
 import (
 	"crypto/sha256"
 	"fmt"
